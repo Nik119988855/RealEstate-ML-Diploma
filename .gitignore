@@ -1,0 +1,20 @@
+# Локальные настройки
+.env
+.env.*
+!.env.example
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Данные и модели
+data/raw/
+data/private/
+*.parquet
+*.zip
+*.csv
+*.pkl
+*.joblib
+*.cbm
